@@ -122,6 +122,41 @@
       "links": [
         {"label": "사이트", "url": "https://stock-dashboard-taupe-rho.vercel.app", "primary": true}
       ]
+    },
+    {
+      "folder": "ClaudeTouchBar",
+      "name": "ClaudeTouchBar",
+      "description": "Claude 상태와 사용량을 Mac Touch Bar에 표시하는 Swift 앱",
+      "status": "DEV",
+      "links": []
+    },
+    {
+      "folder": "ppt-html-examples",
+      "name": "ppt-html-examples",
+      "description": "ppt-html 스킬로 만든 발표 자료 예시 덱 18개 모음",
+      "status": "LIVE",
+      "links": []
+    },
+    {
+      "folder": "reference-analysis-system",
+      "name": "reference-analysis-system",
+      "description": "영상·이미지·URL을 분석해 창작 참고자료로 저장하는 로컬 도구",
+      "status": "DEV",
+      "links": []
+    },
+    {
+      "folder": "경기나우",
+      "name": "경기나우",
+      "description": "경기 지역 콘텐츠 작업 프로젝트 (ttapp 관리)",
+      "status": "DEV",
+      "links": []
+    },
+    {
+      "folder": "매스커뮤니케이션",
+      "name": "매스커뮤니케이션",
+      "description": "시험답안 자동평가 로컬 웹앱 (Next.js, OpenAI)",
+      "status": "DEV",
+      "links": []
     }
   ]
 }
