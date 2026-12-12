@@ -40,78 +40,12 @@
       ]
     },
     {
-      "folder": "art-card-studio",
-      "name": "Art Card Studio",
-      "description": "V1 기존 제작기와 V2 직접 요소 편집·43개 스타일별 다국어 폰트·플랫폼별 반응형 조판을 함께 관리하는 통합 프로젝트",
-      "status": "LIVE",
-      "links": [],
-      "linkGroups": [
-        {
-          "label": "Version 1",
-          "links": [
-            {"label": "V1 카드 만들기", "url": "https://art-card-studio.vercel.app", "primary": true},
-            {"label": "V1 템플릿 관리", "url": "https://art-card-studio.vercel.app/admin"}
-          ]
-        },
-        {
-          "label": "Version 2",
-          "links": [
-            {"label": "V2 간편 제작기", "url": "https://art-card-studio-v2.vercel.app"},
-            {"label": "V2 템플릿 제작실", "url": "https://art-card-studio-v2.vercel.app/admin"}
-          ]
-        }
-      ]
-    },
-    {
-      "folder": "art-content-maker-cn",
-      "name": "ART CONTENT MAKER CN",
-      "description": "아이폰 전시 사진·리플렛·Live Photo를 안정적으로 분석하고 채널 반응 데이터에 맞춘 小红书·抖音 중국어 문안, 글자수 제한, 훅, 이중언어 자막과 SRT를 제공하는 모바일 웹앱",
-      "status": "LIVE",
-      "links": [
-        {"label": "사이트", "url": "https://art-content-maker-cn.vercel.app", "primary": true}
-      ]
-    },
-    {
       "folder": "chris-hwangkorea.github.io",
       "name": "전자책 라이브러리",
       "description": "전자책 목록과 파일을 관리하는 개인 라이브러리",
       "status": "LIVE",
       "links": [
         {"label": "라이브러리", "url": "https://chris-hwangkorea.github.io/ebook_library.html", "primary": true}
-      ]
-    },
-    {
-      "folder": "china-food-shortform-automation",
-      "name": "중국 음식 숏폼 자동편집",
-      "description": "세로 촬영 원본의 냄비 중심 구도, 실제 조리 순서·원인 행동 보존, 완성 음식 첫 화면, 맛있는 색감과 선별 ASMR 현장음 기준을 적용한 음식 숏폼 자동편집",
-      "status": "DEV",
-      "links": []
-    },
-    {
-      "folder": "mini-zine-maker",
-      "name": "mini-zine-maker",
-      "description": "8페이지 미니북과 8·16면 아코디언북, 동일 크기 사진 8장 개별 재단형을 지원하며, PDF 드라이버 자동 축소를 피하는 A4 100% 직접 인쇄와 세로·가로 출력 및 상세 제작 안내를 제공하는 인쇄 웹앱",
-      "status": "LIVE",
-      "links": [
-        {"label": "사이트", "url": "https://mini-zine-maker.vercel.app", "primary": true}
-      ]
-    },
-    {
-      "folder": "seoul-workshop-app",
-      "name": "서울워크샵미션카드",
-      "description": "중국 선생님 대상 사진·영상 촬영 미션 카드 웹앱",
-      "status": "LIVE",
-      "links": [
-        {"label": "미션 시작", "url": "https://seoul-workshop-app.vercel.app", "primary": true}
-      ]
-    },
-    {
-      "folder": "word play",
-      "name": "word play",
-      "description": "사진으로 단어를 배우는 개인용 언어학습 PWA",
-      "status": "LIVE",
-      "links": [
-        {"label": "사이트", "url": "https://capwords-clone.vercel.app", "primary": true}
       ]
     },
     {
@@ -128,13 +62,6 @@
       "name": "ClaudeTouchBar",
       "description": "Claude 상태와 사용량을 Mac Touch Bar에 표시하는 Swift 앱",
       "status": "DEV",
-      "links": []
-    },
-    {
-      "folder": "ppt-html-examples",
-      "name": "ppt-html-examples",
-      "description": "ppt-html 스킬로 만든 발표 자료 예시 덱 18개 모음",
-      "status": "LIVE",
       "links": []
     },
     {
