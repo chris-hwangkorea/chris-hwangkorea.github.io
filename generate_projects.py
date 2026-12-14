@@ -2,6 +2,7 @@
 import argparse
 import html
 import json
+import unicodedata
 from datetime import date
 from pathlib import Path
 
@@ -13,13 +14,18 @@ DEFAULT_PROJECT = {
 }
 
 
+def nfc(name):
+    # macOS 폴더명은 NFD, 설정 파일은 NFC일 수 있어 한글 이름을 NFC로 통일
+    return unicodedata.normalize("NFC", name)
+
+
 def build_projects(root, config):
-    configured = {item["folder"]: item for item in config.get("projects", [])}
-    ignored = set(config.get("ignored", []))
+    configured = {nfc(item["folder"]): item for item in config.get("projects", [])}
+    ignored = {nfc(name) for name in config.get("ignored", [])}
     folders = {
-        path.name
+        nfc(path.name)
         for path in root.iterdir()
-        if path.is_dir() and not path.name.startswith(".") and path.name not in ignored
+        if path.is_dir() and not path.name.startswith(".") and nfc(path.name) not in ignored
     }
     folders.update(configured)
 
